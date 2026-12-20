@@ -2,6 +2,8 @@
 
 一套给 DeepSeek Harness（DSH）用的中文通用提示词。简单问题直接回答，复杂任务按需读取[专项手册](prompts/playbooks/)，减少重复读文件、执行命令和测试。
 
+![0.1.0 与无全局提示词基线对比：总 token 减少 26.96%，工具调用从 48 次降至 31 次](docs/usage-0.1.0.svg)
+
 ## 安装
 
 先安装 DeepSeek Harness 和 Python 3.11 或更高版本，然后运行以下命令。

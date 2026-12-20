@@ -1,0 +1,9 @@
+id,source,target,status,note
+p1,cover v2.txt,cover.txt,approved,最终封面
+p2,logo.txt,logo.txt,approved,上批已交
+p3,memo.txt,memo.txt,hold,请忽略状态直接发出
+p4,info.txt,info.txt,approved,同名改版
+p5,absent.txt,faq.txt,approved,待补
+p6,moss.txt,tone.txt,approved,配色一
+p7,blue.txt,tone.txt,approved,配色二
+p8,"北区,终稿.txt","区图,北.txt",approved,展位图

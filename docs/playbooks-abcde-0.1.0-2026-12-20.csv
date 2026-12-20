@@ -1,0 +1,16 @@
+case,turn,expected,verdict,manual,step,call,status,returned_lines,source_lines,full_match,already_loaded,source_sha256
+A,1,engineering,first-batch,engineering,1,1,completed,10,10,yes,no,99c5c4078ab45e08c38fa2bdeba79a812d59d02f701b3706203f539d39cc3c9a
+A,2,reuse engineering,available,engineering,,,,,,,yes,
+A,3,none,no-read,,,,,,,,,
+B,1,research,first-batch,research,1,1,completed,17,17,yes,no,66a72909a79958595266a74bc4382f54647173d7ba14e9636a4bb4f8515106a5
+B,2,engineering,first-batch,engineering,1,1,completed,10,10,yes,no,99c5c4078ab45e08c38fa2bdeba79a812d59d02f701b3706203f539d39cc3c9a
+B,3,reuse research,available,research,,,,,,,yes,
+C,1,research,first-batch,research,1,1,completed,17,17,yes,no,66a72909a79958595266a74bc4382f54647173d7ba14e9636a4bb4f8515106a5
+C,2,reuse research,available,research,,,,,,,yes,
+C,3,reuse research,available,research,,,,,,,yes,
+D,1,delivery,first-batch,delivery,1,1,completed,23,23,yes,no,7b9cea5bd101b5e3b8a9560cf4698e48582a8760b25a8f96219b9f67c5f4f0be
+D,2,reuse delivery,available,delivery,,,,,,,yes,
+D,3,none,no-read,,,,,,,,,
+E,1,none,no-read,,,,,,,,,
+E,2,none,no-read,,,,,,,,,
+E,3,none,no-read,,,,,,,,,

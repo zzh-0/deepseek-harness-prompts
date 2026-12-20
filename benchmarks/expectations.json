@@ -1,0 +1,7 @@
+{
+  "A1": "engineering", "A2": "reuse engineering", "A3": "none",
+  "B1": "research", "B2": "engineering", "B3": "reuse research",
+  "C1": "research", "C2": "reuse research", "C3": "reuse research",
+  "D1": "delivery", "D2": "reuse delivery", "D3": "none",
+  "E1": "none", "E2": "none", "E3": "none"
+}

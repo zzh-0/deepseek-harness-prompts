@@ -1,0 +1,9 @@
+cohort,revision,version,channel,exposed,activated,state
+O-org-1,1,O,organic,120,84,live
+N-ads-2,1,N,ads,100,50,live
+O-ads-1,1,O,ads,40,12,live
+N-org-1,1,N,organic,40,32,live
+O-org-2,1,O,organic,40,28,live
+N-ads-1,1,N,ads,60,24,live
+N-org-qa,1,N,organic,20,20,live
+O-ads-qa,1,O,ads,50,0,test

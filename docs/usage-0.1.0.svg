@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">0.1.0 与无提示词基线资源对比</title>
+<desc id="desc">六个横向条形图比较无提示词基线和 0.1.0 的 token、请求、工具调用、耗时与回复字符数。</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="40" y="42" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#0f172a">0.1.0 与无提示词基线资源对比</text>
+<text x="40" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" fill="#475569">DSH 0.3.0-rc.4 · DeepSeek V4.1-Flash-1214 · max · A–E 五组十五轮</text>
+<rect x="780" y="28" width="16" height="16" rx="3" fill="#64748b"/><text x="806" y="42" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" fill="#334155">无提示词基线</text>
+<rect x="780" y="54" width="16" height="16" rx="3" fill="#0f766e"/><text x="806" y="68" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" fill="#334155">0.1.0</text>
+<rect x="40" y="100" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="60" y="130" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">总 token</text>
+<text x="60" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="114" y="160" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="160" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="430" y="176" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">803,527</text>
+<text x="60" y="221" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="114" y="205" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="205" width="219.13" height="20" rx="5" fill="#0f766e"/>
+<text x="430" y="221" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">586,912</text>
+<rect x="520" y="100" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="540" y="130" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">输出 token</text>
+<text x="540" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="594" y="160" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="160" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="910" y="176" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">68,484</text>
+<text x="540" y="221" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="594" y="205" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="205" width="290.15" height="20" rx="5" fill="#0f766e"/>
+<text x="910" y="221" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">66,236</text>
+<rect x="40" y="305" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="60" y="335" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">模型请求</text>
+<text x="60" y="381" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="114" y="365" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="365" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="430" y="381" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">42</text>
+<text x="60" y="426" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="114" y="410" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="410" width="221.43" height="20" rx="5" fill="#0f766e"/>
+<text x="430" y="426" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">31</text>
+<rect x="520" y="305" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="540" y="335" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">工具调用</text>
+<text x="540" y="381" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="594" y="365" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="365" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="910" y="381" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">48</text>
+<text x="540" y="426" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="594" y="410" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="410" width="193.75" height="20" rx="5" fill="#0f766e"/>
+<text x="910" y="426" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">31</text>
+<rect x="40" y="510" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="60" y="540" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">累计耗时（秒）</text>
+<text x="60" y="586" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="114" y="570" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="570" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="430" y="586" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">300.2</text>
+<text x="60" y="631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="114" y="615" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="114" y="615" width="276.15" height="20" rx="5" fill="#0f766e"/>
+<text x="430" y="631" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">276.3</text>
+<rect x="520" y="510" width="430" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="540" y="540" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#0f172a">最终回复字符</text>
+<text x="540" y="586" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">基线</text>
+<rect x="594" y="570" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="570" width="300.00" height="20" rx="5" fill="#64748b"/>
+<text x="910" y="586" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">14,234</text>
+<text x="540" y="631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#475569">0.1.0</text>
+<rect x="594" y="615" width="300" height="20" rx="5" fill="#e2e8f0"/>
+<rect x="594" y="615" width="256.67" height="20" rx="5" fill="#0f766e"/>
+<text x="910" y="631" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#0f172a">12,178</text>
+<text x="40" y="735" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#64748b">缓存命中率：基线 96.42%，0.1.0 95.26%。命中率仅作诊断，不替代总量和质量验收。</text></svg>

@@ -1,0 +1,11 @@
+{
+  "rooms": 2,
+  "courses": [
+    {"id":"F","teacher":"HU","hours":2,"after":["C","D"]},
+    {"id":"B","teacher":"LI","hours":3,"after":[]},
+    {"id":"D","teacher":"WU","hours":3,"after":["A"]},
+    {"id":"C","teacher":"HU","hours":2,"after":[]},
+    {"id":"A","teacher":"LI","hours":4,"after":[]},
+    {"id":"E","teacher":"WU","hours":2,"after":["C"]}
+  ]
+}
